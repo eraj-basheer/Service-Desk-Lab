@@ -19,7 +19,7 @@ See [`LAB-GUIDE.md`](LAB-GUIDE.md) for a brief outline of each stage.
 
 - `README.md`: short project overview and repository map.
 - `LAB-GUIDE.md`: brief outline of the build stages.
-- `tickets/`: the ten written-up cases and a ticket template.
+- `tickets/`: the ten written-up cases.
 - `runbooks/`: joiner and leaver procedures.
 - `knowledge base/`: five end-user self-service guides.
 - `scripts/`: the joiner and leaver automation, retained as evidence of scripting ability.
@@ -45,18 +45,20 @@ The fictional staff roster and asset register were kept outside the published re
 
 ## What the ten cases demonstrate
 
-| Case | Skill on show |
-|---|---|
-| T-001 Password reset and account unlock | Identity verification, log-driven diagnosis, user communication |
-| T-002 Licence shortage | Seat capacity, identifying a stale licence holder, reclaiming it safely |
-| T-003 Shared mailbox missing in Outlook | Separating a correct permission from client-side propagation |
-| T-004 MFA reset after a lost phone | Secure recovery after manager verification, adding a second method |
-| T-005 Repeated sign-outs | Reading sign-in logs and ruling out compromise |
-| T-006 Missing invoice email | Message trace evidence and inbox-rule diagnosis |
-| T-007 New starter | End-to-end onboarding and verification |
-| T-008 Leaver with mailbox handover | Operational sequencing: convert the mailbox before reclaiming the licence |
-| T-009 Compliance failure blocking access | Intune compliance feeding Conditional Access, then restoring access |
-| T-010 Printer offline | Client-side triage of a queue, port and driver |
+| Case | Jira request type | Priority | Skill on show |
+|---|---|---|---|
+| T-001 Password reset and account unlock | Password reset | P3 | Identity verification, log-driven diagnosis, user communication |
+| T-002 Licence shortage: 26th user | New starter | P2 | Seat capacity, identifying a stale licence holder, reclaiming it safely |
+| T-003 Shared mailbox not updating on the web | Access request | P3 | Delegated access, web-client behaviour and adding a shared folder manually |
+| T-004 MFA reset after a lost phone | Access request | P2 | Secure recovery after manager verification, adding a second method |
+| T-005 Failed sign-in investigation | Access request | P3 | Reading sign-in logs and ruling out compromise |
+| T-006 Message trace for a missing email | Software / email issue | P3 | Message trace evidence and inbox-rule diagnosis |
+| T-007 New starter (joiner) | New starter | P2 | End-to-end onboarding and verification |
+| T-008 Leaver with mailbox handover and licence reclaim | Leaver | P2 | Operational sequencing: convert the mailbox before reclaiming the licence |
+| T-009 Intune compliance failure blocked by Conditional Access | Access request | P2 | Intune compliance feeding Conditional Access, then restoring access |
+| T-010 SharePoint site access denied | Access request | P3 | SharePoint permissions, group-based access and least privilege |
+
+All ten were recorded in Jira Service Management with the request type and priority shown above. The markdown files are the narrative; Jira is proof that each case moved through a queue with a clock.
 
 
 
