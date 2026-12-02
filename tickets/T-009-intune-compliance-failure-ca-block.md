@@ -1,13 +1,12 @@
 # T-009 - Intune compliance failure blocked by Conditional Access
 
-**Status:** ☐
+**Status:** Resolved
 **Priority:** P2
 **Request type:** Access request
 **Channel:** Portal
 **Reported by:** samueldlamini
-**Date opened:** YYYY-MM-DD
-**Date resolved:** YYYY-MM-DD
-**Time taken:** ~35 minutes
+**Date opened:** 2026-12-2
+**Date resolved:** 2026-12-2
 
 ## Scenario
 
@@ -57,8 +56,9 @@ No article yet. A "why am I blocked from Microsoft 365 on my device" article wou
 ## Evidence
 
 - Compliance state and the failing setting
-- Sign-in log with the CA policy applied
-- The block page
-- Restored compliant state
 
-![Compliance state](../evidence/T-009_ca-block_01-compliance.png)
+- The block page
+
+- Failed sign-in log
+
+- Restored compliant state

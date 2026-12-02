@@ -1,54 +1,52 @@
-# T-003 - Shared mailbox not showing in Outlook
+# T-003 - Shared mailbox visible in desktop Outlook but not updating on the web
 
-**Status:** ☐
+**Status:** Resolved
 **Priority:** P3
 **Request type:** Access request
 **Channel:** Email
 **Reported by:** rebeccatan
-**Date opened:** YYYY-MM-DD
-**Date resolved:** YYYY-MM-DD
-**Time taken:** ~25 minutes, including a 30-minute wait
+**Date opened:** 2026-11-30
+**Date resolved:** 2026-11-30
 
 ## Scenario
 
-Rebecca Tan was granted access to the Accounts Payable shared mailbox an hour ago. She can see it in Outlook on the web but not in Outlook on her desktop. She can send from the address when she types it manually, which suggests the permission is correct and the client is the problem.
+Rebecca Tan was granted access to the Accounts Payable shared mailbox an hour ago. The mailbox appears in her desktop Outlook, but it does not appear in Outlook on the web under the same account. She can send from the address when she types it manually in the browser, so the permission is live and the difference is between the two clients.
 
 ## Symptoms
 
-- Shared mailbox missing from the desktop folder pane
-- Visible in Outlook on the web
-- Send As appears to work
+- Accounts Payable is visible in desktop Outlook's folder pane
+- The same mailbox is missing from Outlook on the web's left pane
+- Send As works from Outlook on the web when the address is typed manually, so access exists in both clients even though the web folder is not shown
 
 ## Impact
 
-One user degraded - the workaround exists, so P3.
+One user degraded on the web client only. Desktop access works, so a workaround exists and this is P3.
 
 ## Troubleshooting
 
 1. Confirm the permission is actually granted: **Exchange admin centre → Recipients → Mailboxes** → open Accounts Payable → **Delegation** → check the Full Access and Send As entries for Rebecca.
-2. Check whether automapping is enabled on the permission and whether any explicit deny entry overrides it.
-3. Check Outlook's cached mode and whether the client has been fully restarted (not just closed to the tray).
-4. Check the account's automapping setting if the client has been configured with a policy.
+2. Check the mailbox is being added the expected way in Outlook on the web. In the left pane, right-click **Folders** → **Add shared folder or mailbox** and enter `accounts.payable@coveconsult.onmicrosoft.com`.
+3. Check browser state. Have the user sign out completely, clear the site data for Outlook on the web, or test in a private window.
+4. Check automapping expectations. Automapping adds shared mailboxes to desktop Outlook automatically; Outlook on the web may require the user to add the mailbox explicitly the first time.
 
 ## Root cause
 
-The permission was correct, but automapping had not propagated to the Outlook profile yet. Automapping is delivered through Active Directory and can take up to 30 minutes, and a full Outlook restart is required afterwards.
+The permission was correct, but Rebecca expected automapping to work the same way in Outlook on the web as it did in desktop Outlook. The mailbox was automatically visible in her desktop profile, but in Outlook on the web it needed to be added as a shared folder. After the mailbox was added and the web session was refreshed, the two clients matched.
 
 ## Resolution
 
-1. Confirmed the permission and automapping flag.
-2. Told the user to close Outlook completely, wait, and reopen.
-3. When it still had not appeared after 30 minutes, added the mailbox manually:
-   **File → Account Settings → Change → More Settings → Advanced → Add**.
-4. Restarted Outlook.
+1. Confirmed the Full Access and Send As permissions were present in the Exchange admin centre.
+2. In Outlook on the web, right-clicked **Folders** in the left pane and selected **Add shared folder or mailbox**.
+3. Entered `accounts.payable@coveconsult.onmicrosoft.com` and added it.
+4. Signed out and back in to confirm the folder stayed visible after a fresh session.
 
 ## Verification
 
-The mailbox appeared in the folder pane and the user could open it. Send As was tested with a message to the user's own address.
+Outlook on the web now showed Accounts Payable in the left pane, matching desktop Outlook. The user could open the mailbox and send a test message from the shared address.
 
 ## Escalation decision
 
-Not escalated. If the permission were missing or denied, this would go to the Exchange administrator.
+Not escalated. If the permission were missing, the mailbox failed to open after being added, or the issue affected multiple users in the web client, this would go to the Exchange administrator.
 
 ## Knowledge base
 
@@ -57,7 +55,11 @@ KB-03.
 ## Evidence
 
 - Delegation entry in the Exchange admin centre
-- The manual Add dialog
-- The mailbox visible in the folder pane
 
-![Mailbox permissions](../evidence/T-003_shared-mailbox_01-permissions.png)
+- Desktop Outlook folder pane showing the mailbox
+
+- Outlook on the web left pane before adding the mailbox
+
+- Outlook on the web confirmation "Shared email account added" dialog
+
+

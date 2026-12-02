@@ -1,17 +1,16 @@
 # T-007 - New starter (joiner)
 
-**Status:** ☐
+**Status:** Resolved
 **Priority:** P2
 **Request type:** New starter
 **Channel:** Portal
 **Reported by:** helencartwright
-**Date opened:** YYYY-MM-DD
-**Date resolved:** YYYY-MM-DD
-**Time taken:** ~40 minutes
+**Date opened:** 2026-12-2
+**Date resolved:** 2026-12-2
 
 ## Scenario
 
-Nadia Haddad starts Monday as an Accounts Receivable Officer in Finance. Department, title, office and manager are confirmed. A spare laptop is in the asset register.
+Nadia Haddad starts Monday as an Accounts Receivable Officer in Finance. Department, title, office and manager are confirmed.
 
 ## Symptoms
 
@@ -23,9 +22,8 @@ A new starter cannot work if not completed. P2 by default: scheduled, but blocki
 
 ## Pre-checks
 
-- [ ] Start date and manager confirmed
-- [ ] Spare laptop recorded in the asset register
-- [ ] Licence seat available
+- Start date and manager confirmed
+- Licence seat available
 
 ## Steps
 
@@ -35,9 +33,8 @@ Follow `runbooks/joiner.md`:
 2. Confirm the dynamic department group resolved: **Entra admin centre → Groups → SG-Dept-Finance → Members**.
 3. Add the user to `SG-Licence-BusinessPremium` in the Entra admin centre.
 4. Set the manager on the user's Entra profile.
-5. Record the spare laptop against the user in the asset register.
-6. Add any shared mailbox access needed.
-7. Send the welcome email with the temporary password and KB-01.
+5. Add any shared mailbox access needed.
+6. Send the welcome email with the temporary password and KB-01.
 
 ## Troubleshooting
 
@@ -47,15 +44,14 @@ Follow `runbooks/joiner.md`:
 
 ## Resolution
 
-Record what was created: UPN, licence, asset tag, mailbox access.
+Record what was created: UPN, licence and mailbox access.
 
 ## Verification
 
-- [ ] User signs in at `portal.office.com`
-- [ ] MFA registration prompt appears
-- [ ] Mailbox reachable
-- [ ] Correct group membership resolved
-- [ ] Laptop recorded against the user
+- User signs in at `portal.office.com`
+- MFA registration prompt appears
+- Mailbox reachable
+- Correct group membership resolved
 
 ## Escalation decision
 
@@ -67,9 +63,10 @@ KB-01 sent in the welcome email.
 
 ## Evidence
 
-- User in Entra with department and title
-- Licence assigned
-- Asset record updated
+- User in Entra with licence and groups assigned
+
 - Welcome email sent
 
-![New user](../evidence/T-007_joiner_01-user.png)
+- Authenticator setup upon first sign-in
+
+

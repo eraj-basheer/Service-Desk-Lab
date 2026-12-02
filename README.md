@@ -21,7 +21,7 @@ See [`LAB-GUIDE.md`](LAB-GUIDE.md) for a brief outline of each stage.
 - `LAB-GUIDE.md`: brief outline of the build stages.
 - `tickets/`: the ten written-up cases and a ticket template.
 - `runbooks/`: joiner and leaver procedures.
-- `kb/`: five end-user self-service guides.
+- `knowledge base/`: five end-user self-service guides.
 - `scripts/`: the joiner and leaver automation, retained as evidence of scripting ability.
 - `evidence/`: screenshot placeholders referenced by the tickets.
 
@@ -34,12 +34,12 @@ The fictional staff roster and asset register were kept outside the published re
 | ---------------------------- | ------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
 | Microsoft 365 administration | Bulk user provisioning, dynamic groups by department attribute, group-based licensing                   | T-002, T-007, `scripts/New-LabUsers.ps1`            |
 | Identity and access          | MFA registration and reset, SSPR, sign-in log analysis, break-glass admin planning                      | T-001, T-004, T-005                                 |
-| Exchange Online              | Shared mailboxes, Full Access versus Send As, automapping behaviour, message trace                      | T-003, T-006, `kb/03-accessing-a-shared-mailbox.md` |
+| Exchange Online              | Shared mailboxes, Full Access versus Send As, automapping behaviour, message trace                      | T-003, T-006, `knowledge base/03-accessing-a-shared-mailbox.md` |
 | Endpoint management          | Entra join, Intune enrolment, compliance policy, remote Microsoft 365 Apps deployment                   | T-009                                               |
 | Security                     | Three Conditional Access policies and the device to compliance to access chain                          | T-009                                               |
 | Service desk practice        | Request types, impact-based P1-P4 priorities, SLAs, queues, self-service portal                         | All ten tickets                                     |
 | Incident writing             | Symptoms, impact, troubleshooting including dead ends, root cause, resolution, verification, escalation | `tickets/`                                          |
-| Procedural documentation     | Repeatable joiner and leaver runbooks, five plain-language user guides                                  | `runbooks/`, `kb/`                                  |
+| Procedural documentation     | Repeatable joiner and leaver runbooks, five plain-language user guides                                  | `runbooks/`, `knowledge base/`                       |
 | Automation                   | Joiner provisioning and leaver closeout, including licence reclaim and mailbox conversion               | `scripts/`                                          |
 
 

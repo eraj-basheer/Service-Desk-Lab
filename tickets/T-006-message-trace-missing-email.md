@@ -1,13 +1,12 @@
 # T-006 - Message trace for a missing email
 
-**Status:** ☐
+**Status:** Resolved
 **Priority:** P3
 **Request type:** Software / email issue
 **Channel:** Email
 **Reported by:** callumfraser
-**Date opened:** YYYY-MM-DD
-**Date resolved:** YYYY-MM-DD
-**Time taken:** ~15 minutes
+**Date opened:** 2026-12-1
+**Date resolved:** 2026-12-1
 
 ## Scenario
 
@@ -60,7 +59,7 @@ No article - too specific to this mailbox. A general "check your inbox rules" ar
 ## Evidence
 
 - Trace output with status and detail
-- The inbox rule
-- The message in the folder
 
-![Message trace](../evidence/T-006_message-trace_01-trace.png)
+- The inbox rule
+
+- The message in the folder

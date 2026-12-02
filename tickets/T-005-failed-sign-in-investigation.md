@@ -1,13 +1,12 @@
 # T-005 - Failed sign-in investigation
 
-**Status:** ☐
+**Status:** Resolved
 **Priority:** P3
 **Request type:** Access request
 **Channel:** Phone
 **Reported by:** olivergrant
-**Date opened:** YYYY-MM-DD
-**Date resolved:** YYYY-MM-DD
-**Time taken:** ~20 minutes
+**Date opened:** 2026-12-1
+**Date resolved:** 2026-12-2
 
 ## Scenario
 
@@ -56,8 +55,10 @@ No article - but a "why do I keep getting signed out" article would be useful.
 
 ## Evidence
 
-- Sign-in log table, IP addresses redacted
+- Sign-in log table showing failed sign-ins
+
 - The failing client identified
+
 - The 24-hour follow-up
 
-![Sign-in log](../evidence/T-005_signin-investigation_01-log.png)
+

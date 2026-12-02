@@ -1,13 +1,12 @@
 # T-002 - Licence shortage: 26th user, reclaim from a leaver
 
-**Status:** ☐
+**Status:** Resolved
 **Priority:** P2
 **Request type:** New starter
 **Channel:** Portal
 **Reported by:** helencartwright
-**Date opened:** YYYY-MM-DD
-**Date resolved:** YYYY-MM-DD
-**Time taken:** ~35 minutes
+**Date opened:** 2026-11-30
+**Date resolved:** 2026-11-30
 
 ## Scenario
 
@@ -27,22 +26,22 @@ A new starter cannot work. P2 - scheduled, and blocking someone's first day, but
 
 1. Confirm the cap in the **Microsoft 365 admin centre → Billing → Licences** → Business Premium: compare purchased, assigned and available seats.
 2. Identify who holds a seat and should not: **Entra admin centre → Groups → SG-Licence-BusinessPremium → Members**. Check each member's account state under **Users → Active users**.
-3. Cross-check against the leaver list. A leaver whose account was disabled but never removed from the licensing group is the usual cause.
+3. Cross-check against the leaver list. Imogen Doyle's account had been disabled but she was never removed from the licensing group, which is the usual cause.
 
 ## Root cause
 
-The previous leaver was disabled but not removed from the licensing group, so the seat was never reclaimed. The leaver runbook's licence step had been skipped because the mailbox was converted first and the process was considered finished.
+Imogen Doyle was disabled but not removed from the licensing group, so her seat was never reclaimed. The leaver runbook's licence step had been skipped because the mailbox was converted first and the process was considered finished.
 
 ## Resolution
 
 1. Confirmed the leaver's last day had passed and the mailbox handover was complete.
-2. Removed the leaver from `SG-Licence-BusinessPremium`.
+2. Removed Imogen Doyle from `SG-Licence-BusinessPremium`.
 3. Added Ryan to the group.
 4. Confirmed the seat was assigned and Ryan could sign in.
 
 ## Verification
 
-The licence page showed all 25 purchased seats assigned, with Ryan now holding the seat reclaimed from the leaver. Ryan confirmed sign-in.
+The licence page showed all 25 purchased seats assigned, with Ryan now holding the seat reclaimed from Imogen Doyle. Ryan confirmed sign-in.
 
 ## Escalation decision
 
@@ -54,8 +53,9 @@ Updated `runbooks/leaver.md` so licence reclaim cannot be skipped.
 
 ## Evidence
 
-- Unlicensed state of the new account
-- Assigned/available seat counts before and after
-- Leaver still listed as a group member
+- All 25 licences assigned
 
-![Licence counts](../evidence/T-002_licence-shortage_01-consumed-units.png)
+- Imogen Doyle removed from the group
+
+- Ryan Costa assigned licence 
+

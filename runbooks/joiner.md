@@ -75,7 +75,7 @@ In the asset register, set the spare laptop to:
 
 ### 6. Hand over access
 
-- [ ] Add them to any shared mailbox they need (see `kb/03-accessing-a-shared-mailbox.md`)
+- [ ] Add them to any shared mailbox they need (see `knowledge base/03-accessing-a-shared-mailbox.md`)
 - [ ] Send the welcome email with the temporary password and MFA registration instructions (KB-01)
 
 ### 7. Verify

@@ -1,14 +1,12 @@
 # T-001 - Password reset and account unlock
 
-**Status:** 
+**Status:** Resolved
 **Priority:** P3
 **Request type:** Password Reset
 **Channel:** Phone
 **Reported by:** priyaraman
-**Date opened:** 2026-11-26
-**Date resolved:** 2026-11-26
-**Time taken:** ~20 minutes
-
+**Date opened:** 2026-11-28
+**Date resolved:** 2026-11-28
 ## Scenario
 
 Priya Raman returns from leave and cannot sign in. She tried several times and is now locked out. She still has her phone and can approve MFA, so she is a good candidate for self-service - but she has not registered for it yet.
@@ -28,7 +26,6 @@ One user fully blocked. P3 because a workaround exists - she can reach email on 
 1. Confirm the account exists and is enabled: **Microsoft 365 admin centre → Users → Active users** → select the user → check the account state, and re-enable sign-in there if it is blocked.
 2. Check the failure reason: **Entra admin centre → Monitoring → Sign-in logs** → filter by the user → open the latest failures. This distinguishes a lockout from a wrong password.
 3. Open the most recent successful sign-in in the same log and note its time, app and source.
-4. Confirm the MFA methods are still registered: **Entra admin centre → Users** → select the user → **Authentication methods**.
 
 ## Root cause
 
@@ -56,7 +53,9 @@ KB-02, KB-04.
 ## Evidence
 
 - Sign-in log showing the lockout and the failure reason
-- Account state before and after
-- User confirmation
 
-![Sign-in log](../evidence/T-001_password-reset_01-signin-log.png)
+
+- Account state before and after
+
+
+

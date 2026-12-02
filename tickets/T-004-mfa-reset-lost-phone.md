@@ -1,13 +1,12 @@
 # T-004 - MFA reset after a lost phone
 
-**Status:** ☐
+**Status:** Resolved
 **Priority:** P2
 **Request type:** Access request
 **Channel:** Phone
 **Reported by:** jacobpapadopoulos
-**Date opened:** YYYY-MM-DD
-**Date resolved:** YYYY-MM-DD
-**Time taken:** ~30 minutes
+**Date opened:** 2026-12-1
+**Date resolved:** 2026-12-1
 
 ## Scenario
 
@@ -56,8 +55,10 @@ KB-01, KB-04.
 
 ## Evidence
 
-- Methods list before and after
-- Registration confirmation
-- Sign-in log review, redacted
+- Authentication methods list before 
 
-![Authentication methods](../evidence/T-004_mfa-reset_01-methods.png)
+- Authentication methods list after
+
+- Sign-in log review
+
+
