@@ -10,7 +10,6 @@
 
 - [ ] Start date, department, job title, office and manager confirmed
 - [ ] Manager has approved the request in Jira
-- [ ] A spare laptop is recorded in the asset register
 - [ ] A Business Premium licence seat is free (`Get-MgSubscribedSku`)
 
 If no seat is free, raise a licence reclaim before proceeding. See T-002.
