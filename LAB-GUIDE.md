@@ -28,7 +28,7 @@ A short outline of the stages used to build the lab. See `README.md` for the ski
 - Create a Jira Service Management project with six request types, P1-P4 priorities, SLAs and queues.
 - Raise, work and resolve all ten cases, capturing screenshots as evidence.
 
-<img src="evidence/lab-guide-05-jira-service-requests.png" width="800" alt="Jira service request types configured for the lab">
+<img src="evidence/lab-guide-05-jira-service-requests.png" width="600" alt="Jira service request types configured for the lab">
 
 ## 5. Tickets
 
