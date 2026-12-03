@@ -56,14 +56,19 @@ No article yet. A "why am I blocked from Microsoft 365 on my device" article wou
 ## Evidence
 
 - Compliance state and the failing setting
+
   <img src="../evidence/T-009_01-compliance-state.png" width="800" alt="Device compliance state">
+
   <img src="../evidence/T-009_01-failing-setting.png" width="800" alt="Compliance setting that failed">
 
 - The block page
+
   <img src="../evidence/T-009_02-block-page.png" width="450" alt="Conditional Access block page">
 
 - Failed sign-in log
+
   <img src="../evidence/T-009_03-failed-sign-in-log.png" width="700" alt="Failed sign-in log showing Conditional Access failure">
 
 - Restored compliant state
+
   <img src="../evidence/T-009_04-restored-compliant.png" width="800" alt="Device restored to compliant state">

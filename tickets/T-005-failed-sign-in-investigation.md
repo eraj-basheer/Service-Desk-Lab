@@ -56,12 +56,15 @@ No article - but a "why do I keep getting signed out" article would be useful.
 ## Evidence
 
 - Sign-in log table showing failed sign-ins
+
   <img src="../evidence/T-005_01-sign-in-log.png" width="800" alt="Sign-in log table showing failed sign-ins">
 
 - The failing client identified
+
   <img src="../evidence/T-005_02-failing-client.png" width="700" alt="Failing client identified in the sign-in log">
 
 - The 24-hour follow-up
+
   <img src="../evidence/T-005_03-follow-up.png" width="800" alt="Follow-up showing no further failed sign-ins">
 
 

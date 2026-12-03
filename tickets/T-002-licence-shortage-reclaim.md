@@ -54,11 +54,14 @@ Updated `runbooks/leaver.md` so licence reclaim cannot be skipped.
 ## Evidence
 
 - All 25 licences assigned
+
   <img src="../evidence/T-002_01-all-licences-assigned.png" width="800" alt="Business Premium showing all 25 licences assigned">
 
 - Imogen Doyle removed from the group
+
   <img src="../evidence/T-002_02-imogen-removed.png" width="750" alt="Imogen Doyle removed from the licensing group">
 
 - Ryan Costa assigned licence
+
   <img src="../evidence/T-002_03-ryan-assigned.png" width="800" alt="Ryan Costa holding the reclaimed licence">
 

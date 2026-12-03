@@ -54,11 +54,15 @@ KB-02, KB-04.
 ## Evidence
 
 - Sign-in log showing the lockout and the failure reason
+
   <img src="../evidence/T-001_01-sign-in-log.png" width="800" alt="Sign-in log showing the lockout and the failure reason">
+
   <img src="../evidence/T-001_01-lockout-detail.png" width="600" alt="Lockout failure detail">
 
 - Account state before and after
+
   <img src="../evidence/T-001_02-account-state-before.png" width="650" alt="Account state before the fix">
+
   <img src="../evidence/T-001_02-account-state-after.png" width="650" alt="Account state after the fix">
 
 
