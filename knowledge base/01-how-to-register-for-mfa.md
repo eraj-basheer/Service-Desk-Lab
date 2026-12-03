@@ -1,6 +1,6 @@
 # KB-01 - How to register for multi-factor authentication
 
-**Status:** ☐ Draft
+
 **Audience:** all staff
 **Last reviewed:** 2026-11
 
