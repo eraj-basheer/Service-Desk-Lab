@@ -1,11 +1,11 @@
 # T-002 - Licence shortage: 26th user, reclaim from a leaver
 
-**Status:** Resolved
-**Priority:** P2
-**Request type:** New starter
-**Channel:** Portal
-**Reported by:** helencartwright
-**Date opened:** 2026-11-30
+**Status:** Resolved  
+**Priority:** P2  
+**Request type:** New starter  
+**Channel:** Portal  
+**Reported by:** helencartwright  
+**Date opened:** 2026-11-30  
 **Date resolved:** 2026-11-30
 
 ## Scenario
@@ -54,8 +54,11 @@ Updated `runbooks/leaver.md` so licence reclaim cannot be skipped.
 ## Evidence
 
 - All 25 licences assigned
+  <img src="../evidence/T-002_01-all-licences-assigned.png" width="800" alt="Business Premium showing all 25 licences assigned">
 
 - Imogen Doyle removed from the group
+  <img src="../evidence/T-002_02-imogen-removed.png" width="750" alt="Imogen Doyle removed from the licensing group">
 
-- Ryan Costa assigned licence 
+- Ryan Costa assigned licence
+  <img src="../evidence/T-002_03-ryan-assigned.png" width="800" alt="Ryan Costa holding the reclaimed licence">
 

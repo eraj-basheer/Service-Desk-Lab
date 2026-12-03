@@ -1,12 +1,13 @@
 # T-001 - Password reset and account unlock
 
-**Status:** Resolved
-**Priority:** P3
-**Request type:** Password Reset
-**Channel:** Phone
-**Reported by:** priyaraman
-**Date opened:** 2026-11-28
+**Status:** Resolved  
+**Priority:** P3  
+**Request type:** Password Reset  
+**Channel:** Phone  
+**Reported by:** priyaraman  
+**Date opened:** 2026-11-28  
 **Date resolved:** 2026-11-28
+
 ## Scenario
 
 Priya Raman returns from leave and cannot sign in. She tried several times and is now locked out. She still has her phone and can approve MFA, so she is a good candidate for self-service - but she has not registered for it yet.
@@ -53,9 +54,12 @@ KB-02, KB-04.
 ## Evidence
 
 - Sign-in log showing the lockout and the failure reason
-
+  <img src="../evidence/T-001_01-sign-in-log.png" width="800" alt="Sign-in log showing the lockout and the failure reason">
+  <img src="../evidence/T-001_01-lockout-detail.png" width="600" alt="Lockout failure detail">
 
 - Account state before and after
+  <img src="../evidence/T-001_02-account-state-before.png" width="650" alt="Account state before the fix">
+  <img src="../evidence/T-001_02-account-state-after.png" width="650" alt="Account state after the fix">
 
 
 

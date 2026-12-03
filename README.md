@@ -23,7 +23,7 @@ See [`LAB-GUIDE.md`](LAB-GUIDE.md) for a brief outline of each stage.
 - `runbooks/`: joiner and leaver procedures.
 - `knowledge base/`: five end-user self-service guides.
 - `scripts/`: the joiner and leaver automation, retained as evidence of scripting ability.
-- `evidence/`: screenshot placeholders referenced by the tickets.
+- `evidence/`: screenshots referenced by the tickets.
 
 The fictional staff roster and asset register were kept outside the published repository, so no personal data is included.
 

@@ -1,11 +1,11 @@
 # T-006 - Message trace for a missing email
 
-**Status:** Resolved
-**Priority:** P3
-**Request type:** Software / email issue
-**Channel:** Email
-**Reported by:** callumfraser
-**Date opened:** 2026-12-1
+**Status:** Resolved  
+**Priority:** P3  
+**Request type:** Software / email issue  
+**Channel:** Email  
+**Reported by:** callumfraser  
+**Date opened:** 2026-12-1  
 **Date resolved:** 2026-12-1
 
 ## Scenario
@@ -59,7 +59,10 @@ No article - too specific to this mailbox. A general "check your inbox rules" ar
 ## Evidence
 
 - Trace output with status and detail
+  <img src="../evidence/T-006_01-trace-output.png" width="700" alt="Message trace output showing status and detail">
 
 - The inbox rule
+  <img src="../evidence/T-006_02-inbox-rule.png" width="700" alt="Inbox rule that moved the message">
 
 - The message in the folder
+  <img src="../evidence/T-006_03-message-in-folder.png" width="600" alt="Invoice message found in the rule destination folder">

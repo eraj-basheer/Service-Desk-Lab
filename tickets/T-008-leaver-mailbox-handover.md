@@ -1,11 +1,11 @@
 # T-008 - Leaver with mailbox handover and licence reclaim
 
-**Status:** Resolved
-**Priority:** P2
-**Request type:** Leaver
-**Channel:** Portal
-**Reported by:** fionamcallister
-**Date opened:** 2026-12-2
+**Status:** Resolved  
+**Priority:** P2  
+**Request type:** Leaver  
+**Channel:** Portal  
+**Reported by:** fionamcallister  
+**Date opened:** 2026-12-2  
 **Date resolved:** 2026-12-2
 
 ## Scenario
@@ -59,11 +59,17 @@ A litigation hold or retention requirement would go to the legal team before the
 ## Evidence
 
 - Active sessions revoked
+  <img src="../evidence/T-008_01-sessions-revoked.png" width="750" alt="Active sessions revoked for the leaver">
 
-- Sign-in blocked and removed from global address list 
+- Sign-in blocked and removed from global address list
+  <img src="../evidence/T-008_02-sign-in-blocked.png" width="500" alt="Sign-in blocked and mailbox hidden from the global address list">
 
 - Mailbox converted into shared mailbox
+  <img src="../evidence/T-008_03-mailbox-converted.png" width="700" alt="Mailbox converted into a shared mailbox">
 
 - Mailbox delegated
+  <img src="../evidence/T-008_04-mailbox-delegated.png" width="550" alt="Mailbox delegated to the manager">
 
 - Licence removed
+  <img src="../evidence/T-008_05-licence-removed.png" width="800" alt="Licence removed from the leaver">
+  <img src="../evidence/T-008_05-revoke-sessions.png" width="550" alt="Session revocation confirmation">

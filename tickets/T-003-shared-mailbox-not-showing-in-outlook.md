@@ -1,11 +1,11 @@
 # T-003 - Shared mailbox visible in desktop Outlook but not updating on the web
 
-**Status:** Resolved
-**Priority:** P3
-**Request type:** Access request
-**Channel:** Email
-**Reported by:** rebeccatan
-**Date opened:** 2026-11-30
+**Status:** Resolved  
+**Priority:** P3  
+**Request type:** Access request  
+**Channel:** Email  
+**Reported by:** rebeccatan  
+**Date opened:** 2026-11-30  
 **Date resolved:** 2026-11-30
 
 ## Scenario
@@ -55,11 +55,15 @@ KB-03.
 ## Evidence
 
 - Delegation entry in the Exchange admin centre
+  <img src="../evidence/T-003_01-delegation.png" width="700" alt="Delegation entry in the Exchange admin centre">
 
 - Desktop Outlook folder pane showing the mailbox
+  <img src="../evidence/T-003_02-desktop-folder-pane.png" width="450" alt="Desktop Outlook folder pane showing the shared mailbox">
 
 - Outlook on the web left pane before adding the mailbox
+  <img src="../evidence/T-003_03-web-before.png" width="550" alt="Outlook on the web before the shared mailbox was added">
 
 - Outlook on the web confirmation "Shared email account added" dialog
+  <img src="../evidence/T-003_04-web-added.png" width="600" alt="Outlook on the web shared account added confirmation">
 
 

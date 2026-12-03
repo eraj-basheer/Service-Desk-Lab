@@ -1,11 +1,11 @@
 # T-004 - MFA reset after a lost phone
 
-**Status:** Resolved
-**Priority:** P2
-**Request type:** Access request
-**Channel:** Phone
-**Reported by:** jacobpapadopoulos
-**Date opened:** 2026-12-1
+**Status:** Resolved  
+**Priority:** P2  
+**Request type:** Access request  
+**Channel:** Phone  
+**Reported by:** jacobpapadopoulos  
+**Date opened:** 2026-12-1  
 **Date resolved:** 2026-12-1
 
 ## Scenario
@@ -55,10 +55,13 @@ KB-01, KB-04.
 
 ## Evidence
 
-- Authentication methods list before 
+- Authentication methods list before
+  <img src="../evidence/T-004_01-methods-before.png" width="800" alt="Authentication methods before the reset">
 
 - Authentication methods list after
+  <img src="../evidence/T-004_02-methods-after.png" width="800" alt="Authentication methods after the reset">
 
 - Sign-in log review
+  <img src="../evidence/T-004_03-sign-in-log.png" width="800" alt="Sign-in log review after the reset">
 
 

@@ -1,11 +1,11 @@
 # T-007 - New starter (joiner)
 
-**Status:** Resolved
-**Priority:** P2
-**Request type:** New starter
-**Channel:** Portal
-**Reported by:** helencartwright
-**Date opened:** 2026-12-2
+**Status:** Resolved  
+**Priority:** P2  
+**Request type:** New starter  
+**Channel:** Portal  
+**Reported by:** helencartwright  
+**Date opened:** 2026-12-2  
 **Date resolved:** 2026-12-2
 
 ## Scenario
@@ -64,9 +64,12 @@ KB-01 sent in the welcome email.
 ## Evidence
 
 - User in Entra with licence and groups assigned
+  <img src="../evidence/T-007_01-user-in-entra.png" width="550" alt="New user in Entra with licence and groups assigned">
 
 - Welcome email sent
+  <img src="../evidence/T-007_02-welcome-email.png" width="700" alt="Welcome email sent to the new starter">
 
 - Authenticator setup upon first sign-in
+  <img src="../evidence/T-007_03-authenticator-setup.png" width="450" alt="Authenticator setup on first sign-in">
 
 

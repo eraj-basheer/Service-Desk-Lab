@@ -1,11 +1,11 @@
 # T-010 - SharePoint site access denied
 
-**Status:** Resolved
-**Priority:** P3
-**Request type:** Access request
-**Channel:** Portal
-**Reported by:** zoemitchell
-**Date opened:** 2026-12-2
+**Status:** Resolved  
+**Priority:** P3  
+**Request type:** Access request  
+**Channel:** Portal  
+**Reported by:** zoemitchell  
+**Date opened:** 2026-12-2  
 **Date resolved:** 2026-12-2
 
 ## Scenario
@@ -62,7 +62,10 @@ A short "how to request access to a SharePoint site" article would reduce repeat
 ## Evidence
 
 - Access denied screen
+  <img src="../evidence/T-010_01-access-denied.png" width="800" alt="SharePoint access denied screen">
 
 - Site permissions showing the Members group
+  <img src="../evidence/T-010_02-site-permissions.png" width="450" alt="SharePoint site permissions showing the Members group">
 
 - Restored access to the site
+  <img src="../evidence/T-010_03-restored-access.png" width="700" alt="Restored access to the SharePoint site">

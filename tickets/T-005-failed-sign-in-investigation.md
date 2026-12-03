@@ -1,11 +1,11 @@
 # T-005 - Failed sign-in investigation
 
-**Status:** Resolved
-**Priority:** P3
-**Request type:** Access request
-**Channel:** Phone
-**Reported by:** olivergrant
-**Date opened:** 2026-12-1
+**Status:** Resolved  
+**Priority:** P3  
+**Request type:** Access request  
+**Channel:** Phone  
+**Reported by:** olivergrant  
+**Date opened:** 2026-12-1  
 **Date resolved:** 2026-12-2
 
 ## Scenario
@@ -56,9 +56,12 @@ No article - but a "why do I keep getting signed out" article would be useful.
 ## Evidence
 
 - Sign-in log table showing failed sign-ins
+  <img src="../evidence/T-005_01-sign-in-log.png" width="800" alt="Sign-in log table showing failed sign-ins">
 
 - The failing client identified
+  <img src="../evidence/T-005_02-failing-client.png" width="700" alt="Failing client identified in the sign-in log">
 
 - The 24-hour follow-up
+  <img src="../evidence/T-005_03-follow-up.png" width="800" alt="Follow-up showing no further failed sign-ins">
 
 
