@@ -41,4 +41,4 @@ The `tickets/` folder holds ten written-up cases, each following the same struct
 - T-007 joiner
 - T-008 leaver
 - T-009 compliance block
-- T-010 printer fault
+- T-010 SharePoint access denied
