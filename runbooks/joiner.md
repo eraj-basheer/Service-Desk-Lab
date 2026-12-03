@@ -6,11 +6,13 @@
 
 **Target:** all access working before the start date. P2 by default, because a failed joiner blocks someone's first day.
 
+All steps below are completed in the Microsoft 365 and Entra admin centres. No scripts are used.
+
 ## Pre-checks
 
 - [ ] Start date, department, job title, office and manager confirmed
 - [ ] Manager has approved the request in Jira
-- [ ] A Business Premium licence seat is free (`Get-MgSubscribedSku`)
+- [ ] A Business Premium licence seat is free in **Microsoft 365 admin centre > Billing > Licences**
 
 If no seat is free, raise a licence reclaim before proceeding. See T-002.
 
@@ -18,89 +20,64 @@ If no seat is free, raise a licence reclaim before proceeding. See T-002.
 
 ### 1. Create the account
 
-Create the account in the Microsoft 365 admin centre with the confirmed name, username, department, job title, office, manager and usage location, then generate a temporary password. The fictional roster is not published in this repository; `scripts/New-LabUsers.ps1` shows how the same provisioning can be automated when a roster is available.
+- [ ] In **Entra admin centre > Users > Active users**, select **New user**
+- [ ] Enter the confirmed display name and username in the form `firstname.lastname@coveconsult.onmicrosoft.com`
+- [ ] Set the temporary password and tick **Require password change on first sign-in**
+- [ ] Fill in Department, Job title, Office and Usage location from the request
+- [ ] Create the user
 
-Create the single user directly:
+Do not put the temporary password in Jira or in this repository. Send it to the starter through an approved secure channel.
 
-```powershell
-Connect-MgGraph -Scopes 'User.ReadWrite.All','Group.ReadWrite.All'
-$passwordProfile = @{ ForceChangePasswordNextSignIn = $true; Password = '<generated>' }
+### 2. Set the manager
 
-$user = New-MgUser `
-    -DisplayName 'Nadia Haddad' `
-    -GivenName 'Nadia' -Surname 'Haddad' `
-    -UserPrincipalName 'nadiahaddad@coveconsult.onmicrosoft.com' `
-    -MailNickname 'nadiahaddad' `
-    -Department 'Finance' -JobTitle 'Accounts Receivable Officer' -OfficeLocation 'Sydney CBD' `
-    -UsageLocation 'AU' -AccountEnabled `
-    -PasswordProfile $passwordProfile
-```
+- [ ] In **Entra admin centre > Users > Active users**, open the new user
+- [ ] Select **Manager**, then **Set manager**
+- [ ] Choose the manager named in the request and save
 
-### 2. Confirm group membership
+### 3. Confirm group membership
 
-Department groups are dynamic - membership follows the `department` attribute, so no manual action is needed. Confirm it resolved:
+Department groups are dynamic. Membership follows the `department` attribute, so no manual member add is needed.
 
-```powershell
-Get-MgGroupMember -GroupId (Get-MgGroup -Filter "displayName eq 'SG-Dept-Finance'").Id -All |
-    Select-Object Id
-```
+- [ ] In **Entra admin centre > Groups**, open `SG-Dept-<department>`
+- [ ] Check that the new user appears in **Members**
+- [ ] If they are missing, check the spelling of the Department field on the user and wait for dynamic membership to refresh
 
-### 3. Assign the licence
+### 4. Assign the licence
 
-Add the user to the licensing group:
+- [ ] In **Entra admin centre > Groups**, open `SG-Licence-BusinessPremium`
+- [ ] Select **Members > Add members**, add the new user and save
+- [ ] Confirm in **Microsoft 365 admin centre > Users > Active users** that Business Premium is listed against the user
 
-```powershell
-$gid = (Get-MgGroup -Filter "displayName eq 'SG-Licence-BusinessPremium'").Id
-New-MgGroupMember -GroupId $gid -DirectoryObjectId $user.Id
-```
+If group-based licensing is not available, assign Business Premium directly from **Microsoft 365 admin centre > Users > Active users > Licences and apps**.
 
-### 4. Set the manager
-
-```powershell
-$manager = Get-MgUser -Filter "userPrincipalName eq 'rebeccatan@coveconsult.onmicrosoft.com'"
-Set-MgUserManagerByRef -UserId $user.Id `
-    -BodyParameter @{ '@odata.id' = "https://graph.microsoft.com/v1.0/users/$($manager.Id)" }
-```
-
-### 5. Assign an asset
-
-In the asset register, set the spare laptop to:
-
-| Column | Value |
-|---|---|
-| AssignedTo | the user's username |
-| Department | their department |
-| Status | `In use` |
-
-### 6. Hand over access
+### 5. Hand over access
 
 - [ ] Add them to any shared mailbox they need (see `knowledge base/03-accessing-a-shared-mailbox.md`)
-- [ ] Send the welcome email with the temporary password and MFA registration instructions (KB-01)
+- [ ] Send the welcome email with MFA registration instructions (KB-01)
+- [ ] Send the temporary password separately through an approved secure channel
 
-### 7. Verify
+### 6. Verify
 
 - [ ] User can sign in at `portal.office.com`
 - [ ] MFA registration prompt appears
-- [ ] Mailbox has a licence and is reachable
-- [ ] Laptop is issued and recorded against the user
+- [ ] Business Premium is shown on the user account and the mailbox is reachable
+- [ ] The user appears in the correct department group
+- [ ] The manager is shown on the user profile
 
 ## Close the ticket
 
-Record in Jira: account created, licence assigned, asset tag issued, welcome email sent, and the verification results.
+Record in Jira: account created, manager set, group membership checked, licence assigned, welcome email sent, and the verification results.
 
 ## Rollback
 
 If the start is cancelled after provisioning:
 
 1. Follow `runbooks/leaver.md`, with the manager as the mailbox delegate.
-2. Set the asset back to `Spare` in the asset register.
-3. Note the cancellation in the ticket.
+2. Note the cancellation in the ticket.
 
 ## Records to update
 
 | Record | Update |
 |---|---|
 | Fictional staff roster | Not published; details held outside the repository |
-| Asset register | Assign the laptop |
-| `temp-passwords.csv` | Generated automatically, never committed |
 | Jira | Joiner ticket resolved |
