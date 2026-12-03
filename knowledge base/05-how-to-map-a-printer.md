@@ -1,7 +1,8 @@
 # KB-05 - How to map a printer
 
-**Status:** ☐ Draft
+
 **Audience:** all staff
+
 **Last reviewed:** 2026-11
 
 ## What this fixes
