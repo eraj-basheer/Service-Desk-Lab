@@ -1,7 +1,8 @@
 # KB-02 - How to reset your own password
 
-**Status:** ☐ Draft
+
 **Audience:** all staff
+
 **Last reviewed:** 2026-11
 
 ## What this fixes
